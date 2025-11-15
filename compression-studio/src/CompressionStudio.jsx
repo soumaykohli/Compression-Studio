@@ -1,0 +1,1 @@
+/* placeholder: user-provided long component code */
